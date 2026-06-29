@@ -1,0 +1,3 @@
+"""
+Core settings and configuration.
+"""
